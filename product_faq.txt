@@ -1,0 +1,58 @@
+Nom du produit : MyApp
+
+Fonctionnalités principales :
+- Gestion de tâches
+- Rappels par email
+- Export PDF
+
+Questions fréquentes :
+Q: Je n'arrive pas à me connecter.
+R: Vérifiez votre email et votre mot de passe. Si vous avez oublié, utilisez le lien "Mot de passe oublié" sur la page de connexion.
+
+Q: Comment supprimer mon compte ?
+R: Allez dans Paramètres > Compte > Supprimer mon compte. Cette action est irréversible.
+
+Q: J'ai oublié mon mot de passe, que faire ?
+R: Sur l'écran de connexion, cliquez sur "Mot de passe oublié", saisissez votre email et suivez le lien reçu pour définir un nouveau mot de passe.
+
+Q: Je ne reçois pas l'email de réinitialisation.
+R: Vérifiez vos spams/courriers indésirables, puis attendez 2 à 5 minutes. Si besoin, refaites la demande et vérifiez que l'email saisi est correct.
+
+Q: Comment changer mon email associé au compte ?
+R: Allez dans Paramètres > Compte > Email. Un email de confirmation peut être demandé.
+
+Q: Comment activer ou désactiver les rappels par email ?
+R: Allez dans Paramètres > Notifications. Vous pouvez activer/désactiver les rappels et choisir leur fréquence.
+
+Q: Je reçois trop de notifications.
+R: Réduisez la fréquence des rappels dans Paramètres > Notifications, ou désactivez les rappels sur certaines tâches.
+
+Q: Comment créer une tâche ?
+R: Appuyez sur le bouton "+" puis saisissez le titre, une date/échéance (optionnel) et enregistrez.
+
+Q: Comment modifier ou supprimer une tâche ?
+R: Ouvrez la tâche, puis utilisez "Modifier" pour changer les détails ou "Supprimer" pour la retirer.
+
+Q: Comment marquer une tâche comme terminée ?
+R: Cochez la case à côté de la tâche ou utilisez l'action "Terminer" dans le détail de la tâche.
+
+Q: Comment fonctionne l’export PDF ?
+R: Allez dans Tâches > Exporter > PDF. Vous pouvez choisir la période (ex : semaine/mois) puis générer le fichier.
+
+Q: L’export PDF est vide ou incomplet.
+R: Vérifiez la période sélectionnée et les filtres (ex : "terminées" / "en cours"). Réessayez après avoir actualisé la liste.
+
+Q: Mes données ne se synchronisent pas entre mes appareils.
+R: Vérifiez que vous êtes connecté avec le même compte sur tous les appareils et que vous avez une connexion Internet. Essayez aussi de vous déconnecter/reconnecter.
+
+Q: L’application est lente ou se bloque.
+R: Fermez et relancez l’application. Si le problème persiste, redémarrez l’appareil et assurez-vous d’avoir la dernière version de l’app.
+
+Q: Comment contacter le support ?
+R: Allez dans Paramètres > Aide > Contacter le support et décrivez le problème. Ajoutez si possible une capture d’écran et votre version d’application.
+
+Q: Quelles données sont collectées ?
+R: L’application stocke vos tâches et paramètres pour fonctionner. Consultez Paramètres > Confidentialité pour le détail et les options.
+
+Q: Comment exporter mes données (autre que PDF) ?
+R: Si disponible, allez dans Paramètres > Données > Exporter (CSV/JSON). Sinon, seule l’exportation PDF est proposée.
